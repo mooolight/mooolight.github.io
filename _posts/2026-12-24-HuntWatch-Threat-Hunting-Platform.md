@@ -41,7 +41,7 @@ By the end you'll have seen:
 The platform is about 1,600 lines of Python and 1,500 of plain JavaScript and
 CSS. No frameworks on the front end, no build step, two Python dependencies.
 
-> **Honesty box.** Everything in this post that says "here is the output" was
+> **Note:** Everything in this post that says "here is the output" was
 > produced by running HuntWatch against its **simulator**, which emits the same
 > JSON a sensor would. What has **not** happened yet: the real sensor has not been
 > loaded on a Windows VM and pointed at HuntWatch, and the language model features
@@ -661,7 +661,7 @@ WS-FIN-01?"* and get an answer written from the stored telemetry, plus an
 **AI analysis** card on every detection and attack chain.
 
 ![The Ask page](/assets/img/huntwatch/ask-page-standin-model.png)
-_The Ask page layout. The reply text here is **placeholder output from a stand-in test server**, not a real model's answer; see the honesty box._
+_The Ask page layout. The reply text here is **placeholder output from a stand-in test server**, not a real model's answer; see the note._
 
 ![AI analysis card](/assets/img/huntwatch/ai-analysis-card-standin-model.png)
 _The AI analysis card on an attack chain page, again showing stand-in placeholder text._
@@ -893,7 +893,7 @@ format, an ingestion pipeline, ATT&CK-mapped detections, Unified Kill Chain
 reconstruction, a hunting interface, and a local LLM that can explain it,
 all in a few thousand lines you can read in an afternoon.
 
-It's not a product, and the honesty box at the top is there for a reason.
+It's not a product, and the note box at the top is there for a reason.
 But next time a real EDR shows you a neat attack graph with a kill chain
 across the top, you'll have a pretty good idea of what's happening behind it,
 and of which parts are harder than they look.
