@@ -5,7 +5,7 @@ categories: [Blue Team, EDR Development]
 tags: [Threat Hunting, EDR, Detection Engineering, Unified Kill Chain, MITRE ATT&CK, LLM, HuntWatch]
 mermaid: true
 image:
-  path: /assets/img/huntwatch/attack-chain.png
+  path: /assets/img/attack-chain.png
   alt: An attack chain in HuntWatch, from a malicious Word document to credential theft
 ---
 
@@ -24,7 +24,7 @@ alerts into attack chains on the **Unified Kill Chain**, draws what the
 attacker did as a graph, lets you hunt through raw events, and lets you ask a
 **self-hosted language model** what is going on.
 
-![An attack chain reconstructed by HuntWatch](/assets/img/huntwatch/attack-chain.png)
+![An attack chain reconstructed by HuntWatch](/assets/img/attack-chain.png)
 _The phishing intrusion from the simulator, as HuntWatch reconstructs it: kill chain coverage, the order of events, and the process graph from Word to LSASS._
 
 By the end you'll have seen:
@@ -475,7 +475,7 @@ across hosts.
 
 ## The chains list
 
-![The attack chains list](/assets/img/huntwatch/attack-chains-list.png)
+![The attack chains list](/assets/img/attack-chains-list.png)
 _Each chain gets an 18-cell strip, one cell per UKC phase, in three groups. Filled cells reaching the right-hand group mean the attacker got to action on objectives._
 
 The three chains here come from the simulator's three scenarios. Reading the
@@ -493,7 +493,7 @@ That's a triage order you can read in two seconds, which is the whole point.
 
 This is the screen the whole project was built towards.
 
-![Attack chain detail](/assets/img/huntwatch/attack-chain.png)
+![Attack chain detail](/assets/img/attack-chain.png)
 _The phishing chain on WS-FIN-01: coverage strip, progression chart, and the start of the activity graph._
 
 It has four parts.
@@ -598,7 +598,7 @@ Detections are what you already knew to look for. Hunting is for what you
 didn't. The Hunt page searches *every* stored event, whether or not a rule
 fired on it.
 
-![The hunt page](/assets/img/huntwatch/hunt-graphs.png)
+![The hunt page](/assets/img/hunt-graphs.png)
 _A query, a per-category timeline of matching events, and a stack count of process images._
 
 ## A small query language
@@ -660,10 +660,10 @@ The last piece is a text box where you can type *"What did upd.exe do on
 WS-FIN-01?"* and get an answer written from the stored telemetry, plus an
 **AI analysis** card on every detection and attack chain.
 
-![The Ask page](/assets/img/huntwatch/ask-page-standin-model.png)
+![The Ask page](/assets/img/ask-page-standin-model.png)
 _The Ask page layout. The reply text here is **placeholder output from a stand-in test server**, not a real model's answer; see the note._
 
-![AI analysis card](/assets/img/huntwatch/ai-analysis-card-standin-model.png)
+![AI analysis card](/assets/img/ai-analysis-card-standin-model.png)
 _The AI analysis card on an attack chain page, again showing stand-in placeholder text._
 
 Two hard requirements shaped this:
@@ -736,7 +736,7 @@ attacker can only talk to.
 
 # Part 9: The rest of the console
 
-![The overview page](/assets/img/huntwatch/overview-ask-box.png)
+![The overview page](/assets/img/overview-ask-box.png)
 _The overview: an Ask box, fleet health tiles, and (below the fold) telemetry volume, detections by severity and tactic, hosts needing attention, and the worst attack chains._
 
 | Page | What it's for |
