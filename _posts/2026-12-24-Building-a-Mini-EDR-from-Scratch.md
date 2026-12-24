@@ -29,7 +29,7 @@ By the end you'll have seen:
 The whole thing is about 500 lines of driver and 1,150 lines of agent, both in
 plain C.
 
-> **Honesty box.** At the time of writing, the sensor **compiles cleanly** and
+> **Note:** At the time of writing, the sensor **compiles cleanly** and
 > its JSON output **validates against HuntWatch's schema and rules**, but it has
 > **not yet been loaded on a real Windows machine**. Treat this as a walkthrough
 > of the design and code, not a battle-tested product. If you follow along, use
