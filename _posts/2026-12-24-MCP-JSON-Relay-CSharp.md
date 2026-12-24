@@ -18,6 +18,26 @@ By the end you will have typed every line of a working project, watched real MCP
 McpClient  ──[ MCP over HTTP · :5050 ]──▶  McpServer  ──[ POST /json · :6060 ]──▶  HttpServer
 ```
 
+# Project layout
+
+```c
+McpDemoHttp/
+├── McpDemoHttp.sln
+├── McpClient/
+│   ├── McpClient.csproj            # ModelContextProtocol 2.4.0
+│   ├── McpCommunicationModule.cs   # connect, list tools, call tools, SendJsonAsync
+│   └── Program.cs                  # [ip] [port] [json]
+├── McpServer/
+│   ├── McpServer.csproj            # ModelContextProtocol.AspNetCore 2.4.0
+│   ├── ForwardingTools.cs          # the send_json tool
+│   └── Program.cs                  # [ip] [port] [http-server-url] | --stdio
+├── HttpServer/
+│   ├── HttpServer.csproj           # no MCP packages at all
+│   ├── JsonEndpoints.cs            # POST /json
+│   └── Program.cs                  # [ip] [port]
+└── McpDemoHttp.Tests/              # 58 xUnit tests
+```
+
 ## What you will learn
 
 - What the Model Context Protocol actually sends, and how it differs from the transport that carries it.
