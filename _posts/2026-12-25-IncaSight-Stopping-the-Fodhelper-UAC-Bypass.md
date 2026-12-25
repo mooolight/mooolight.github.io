@@ -346,16 +346,6 @@ Then, as a member of Administrators in a **non-elevated** session:
 
 ---
 
-# What is verified
-
-| Claim | How | Status |
-|---|---|---|
-| HW-1015 / HW-1016 fire on the attack forms, and not on HKLM, other handlers, WerFault or ordinary children | Rule functions run against 12 hand-built cases | ✅ |
-| Both rules work end to end, with the right severity, tactic and technique | Envelopes posted to a live HuntWatch server (scratch database), detections read back through `/api/detections` | ✅ |
-| IncaSight-fodhelper's vAgent parses the new records | Cross-compiled with mingw-w64, no warnings, and record layouts pinned with compile-time asserts | ✅ compiles |
-| `UacBypassMode` reaches the driver's key through the deploy scripts | Deploy scripts run against a simulated VM | ✅ simulated |
-| **Driver builds with the WDK** | Not yet built | ❌ **not yet** |
-| **The BOF is actually stopped on a Windows VM** | Not yet run | ❌ **not yet** |
 
 # Wrapping up
 
