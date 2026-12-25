@@ -610,7 +610,7 @@ These predate the integration and aren't fixed yet:
 
 # What's next
 
-1. Build the driver with the WDK, run both sensors on one VM, and replace the ❌ rows above with ✅.
+1. Build the driver with the WDK, run both sensors on one VM.
 2. Fix the known issues above, starting with `DllMain` and the blocking return value.
 3. Move vAgent's pipe from a NULL DACL to one that admits only injected processes, or authenticate messages.
 4. Bring the registry callback and WFP work into this tree, which would light up HW-1007, HW-1011 and HW-1012 from IncaSight too.
