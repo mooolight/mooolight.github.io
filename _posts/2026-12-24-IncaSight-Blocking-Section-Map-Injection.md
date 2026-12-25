@@ -14,6 +14,10 @@ create remote thread" injection. My own Beacon Object File collection has an
 injection technique that walks straight past that check:
 **process injection through section maps** (`procinj-sectionmaps`).
 
+```c
+- https://github.com/mooolight/Beacon-Object-Files/tree/main/processinjection/procinj-sectionmaps
+```
+
 This short post is about closing that gap **in the kernel driver**, where
 user-mode tricks like unhooking and direct syscalls don't help the attacker.
 By the end you'll know:
