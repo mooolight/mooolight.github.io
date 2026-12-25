@@ -24,12 +24,6 @@ covers:
 - **prevention** in a new variant, `IncaSight-eppfw`, built from the main tree: a registry callback that parses every firewall rule as it's stored;
 - **detection** with two new [HuntWatch]({% post_url 2026-12-24-HuntWatch-Threat-Hunting-Platform %}) rules, **HW-1017** and **HW-1018**.
 
-> **Honesty box.** The driver's rule parser is unit-tested and the HuntWatch
-> rules are tested end to end. But the driver isn't compiled with the WDK or
-> run on Windows yet, and one design assumption about the firewall service
-> (Part 3) **still has to be confirmed on a VM**. The
-> [last section](#what-is-verified) spells it out.
-{: .prompt-warning }
 
 ---
 
