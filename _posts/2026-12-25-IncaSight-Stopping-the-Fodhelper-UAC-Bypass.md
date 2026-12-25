@@ -19,12 +19,6 @@ This time there are two halves:
 - **Prevention** in a variant of IncaSight (`IncaSight-fodhelper`) with two independent kernel layers: one stops the setup and one stops the payoff;
 - **Detection** in [HuntWatch]({% post_url 2026-12-24-HuntWatch-Threat-Hunting-Platform %}) with two new rules, **HW-1015** and **HW-1016**. They fire on telemetry from IncaSight *and* from the observe-only huntwatch-sensor.
 
-> **Honesty box.** The HuntWatch rules are **tested end to end** against a
-> live HuntWatch server. The IncaSight driver code is **written but not yet
-> compiled with the WDK or run on Windows**. The [last section](#what-is-verified)
-> has the details.
-{: .prompt-warning }
-
 ---
 
 # Part 1: How the bypass works
