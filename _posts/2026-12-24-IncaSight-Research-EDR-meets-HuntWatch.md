@@ -1,5 +1,5 @@
 ---
-title: "IncaSight: A Research EDR That Blocks, and How It Talks to HuntWatch"
+title: "IncaSight: Seeing the Invisible"
 date: 2026-12-24 16:00:00 -500
 categories: [Blue Team, EDR Development]
 tags: [EDR, Windows Internals, Kernel Driver, API Hooking, MinHook, Process Injection, Threat Hunting, HuntWatch, IncaSight]
