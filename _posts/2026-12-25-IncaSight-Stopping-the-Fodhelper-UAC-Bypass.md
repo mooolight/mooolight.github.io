@@ -151,7 +151,7 @@ Three gotchas shaped the code:
 
 - **The same key has two names.** `HKCU\Software\Classes` is a registry symbolic link to a separate hive, `\REGISTRY\USER\<sid>_Classes`. A key created through HKCU may show up as `...\<sid>\Software\Classes\ms-settings\...` (the path the caller typed) or `...\<sid>_Classes\ms-settings\...` (the resolved object). The `*` in the patterns matches both.
 - **Creation paths are often relative.** `RegCreateKeyEx` builds a multi-level path one key at a time, so the callback sees `CompleteName = "command"` relative to a `RootObject` handle for `...\Open`. The full path has to be put back together from the root object's name. Since that happens on *every* key creation in the system, the callback first does a cheap check that the last component is `command` or `CurVer`, and only then resolves names.
-- **Set-value covers what create can't.** If the key already existed, or was created before the driver started, nothing gets created. Refusing *values* in those keys closes that gap. A rename check stops the "build it as `ms-settingz`, then rename it" trick.
+- **Set-value covers what create can't.** If the key already existed, or was created before the driver started, nothing gets created. Refusing *values* in those keys closes that gap. A rename check stops the "build it as `ms-settings`, then rename it" trick.
 
 Value data is copied into the event (inside `__try`, with `ProbeForRead` when
 it's a user-mode buffer), so HuntWatch sees **what the payload would have been**
