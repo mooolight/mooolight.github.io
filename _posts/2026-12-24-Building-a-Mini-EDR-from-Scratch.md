@@ -71,7 +71,7 @@ ways a security product gets visibility on Windows:
 | **Minifilters** | Driver | File system I/O | No (future) |
 | **WFP callouts** | Driver | Network connections | No (future) |
 | **ETW providers** | User mode or kernel | DNS, PowerShell, the Threat-Intelligence provider, lots more | No (future) |
-| **User-mode API hooks** | Inside each process | Specific API calls | No, and EDRs are moving away from these |
+| **User-mode API hooks** | Inside each process | Specific API calls | No |
 
 Kernel callbacks are the backbone of every modern EDR. Microsoft provides
 them precisely so security products don't have to patch the kernel (which
