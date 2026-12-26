@@ -358,7 +358,7 @@ flowchart LR
 
 # Wrapping up
 
-The `eppfirewallblock` technique is defense evasion with a polite face: no
+The `eppfirewallblock` technique is defense evasion that prioritizes OPSEC: no
 process killed, no service stopped, just one well-named firewall rule. But
 every such rule has to be written down somewhere, and it carries the name of
 the product it targets. Reading that rule as it's stored, in the kernel,
