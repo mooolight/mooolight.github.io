@@ -345,17 +345,6 @@ flowchart LR
 
 ---
 
-# What is verified
-
-| Claim | How | Status |
-|---|---|---|
-| The driver's rule parser refuses the BOF's rule and its variants, and lets allow rules, other programs and lookalikes through | The driver's own functions compiled unchanged on Linux, 10 cases | ✅ |
-| HW-1017 / HW-1018 fire correctly, including on huntwatch-sensor-style events (rule string only) | Rule functions against 8 cases, then envelopes posted to a live HuntWatch server | ✅ |
-| `IncaSight-eppfw`'s vAgent parses the new registry records | Cross-compiled with mingw-w64, no warnings, and record layouts pinned with compile-time asserts | ✅ compiles |
-| `FirewallTamperMode` reaches the driver's key through the deploy scripts | Deploy scripts run against a simulated VM | ✅ simulated |
-| **Driver builds with the WDK** | Not yet built | ❌ **not yet** |
-| **Refusing the store stops the live rule (no WFP filter)** | The `netsh wfp show filters` check, on a VM | ❌ **not yet** |
-
 # Wrapping up
 
 The `eppfirewallblock` technique is defense evasion that prioritizes OPSEC: no
