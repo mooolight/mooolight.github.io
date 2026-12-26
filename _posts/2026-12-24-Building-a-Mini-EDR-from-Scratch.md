@@ -58,10 +58,6 @@ And one design rule above all others:
 
 > **The sensor observes. It never blocks, modifies or hides anything.**
 
-That's partly safety (the less a driver does, the less can go wrong) and
-partly about testing: a sensor that changes the system it's watching ruins
-the experiment.
-
 ---
 
 # Part 1: How does an EDR "see" anything?
