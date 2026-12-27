@@ -87,12 +87,6 @@ whichever bucket it's in. That's how the lateral move stands out: WS-FIN-01's
 implant connecting to the file server on port 445 is red, while the dozens of
 ordinary SMB connections to the same server stay grey.
 
-One bug I hit on the way: Python's `ipaddress.is_private` returns `True` for
-the documentation ranges (`192.0.2.0/24`, `198.51.100.0/24`,
-`203.0.113.0/24`). The simulator uses those as attacker addresses, so at first
-the C2 servers showed up as *internal* devices. The fix was a short list of
-the ranges that are actually internal, instead of trusting `is_private`.
-
 ---
 
 # Clicking a host
