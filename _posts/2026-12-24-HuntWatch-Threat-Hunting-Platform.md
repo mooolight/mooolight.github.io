@@ -497,7 +497,7 @@ All 18 phases by stage. Observed phases are filled and show their worst
 severity and a count. For this chain: **6 of 18 phases observed**, all within
 *In* and *Through*.
 
-An empty phase means *no rule fired for it*, not necessariliy that *it didn't happen*. That
+An empty phase means *no rule fired for it*, not necessarily that *it didn't happen*. That
 distinction is printed on the page, because it's the most common way to
 misread a coverage chart.
 
