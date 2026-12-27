@@ -743,21 +743,6 @@ huntwatch-sensor fills in the registry rule IncaSight can't feed. Run both
 and 11 of the 15 rules have a real data source. The remaining four need a
 minifilter, a WFP callout and AMSI/ETW, which is on both roadmaps.
 
----
-
-# Part 7: What is verified
-
-| Claim | How | Status |
-|---|---|---|
-| `vAgent` (incl. `HuntWatchClient.cpp`) compiles and links | mingw-w64 cross-compile, `-Wall -Wextra`, no warnings | ✅ |
-| `vhook.dll` changes compile | Syntax check. The only errors left are older mingw-vs-MSVC header differences. | ✅ |
-| Every event shape the client emits is accepted by HuntWatch | Envelopes built in the client's exact format, run through HuntWatch's Pydantic models | ✅ |
-| HW-1005, HW-1006, HW-1010, HW-1014 fire on those events | Same envelopes, through HuntWatch's own rule functions | ✅ |
-| **Driver changes build with the WDK** | Not yet built. mingw's DDK is too old to check them. | ❌ **not yet** |
-| **End to end on a Windows VM** | Not yet run | ❌ **not yet** |
-| `deploy.sh` / `deploy.ps1` flow: checks, copy, hash verification, install success and failure, test-signing enable → reboot → wait | Run end to end against a **simulated** VM: a fake `ssh` that runs each remote command in local PowerShell with Windows-only commands stubbed, and a fake `scp` | ✅ simulated |
-| Deploy scripts against a real Windows VM (Windows OpenSSH paths, elevated admin sessions, PowerShell 5.1) | Not yet run | ❌ **not yet** |
-
 
 ---
 
