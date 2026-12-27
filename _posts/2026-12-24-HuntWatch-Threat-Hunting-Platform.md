@@ -612,6 +612,32 @@ Backslashes are literal, so Windows paths can be pasted as they are:
 `image:C:\Windows\System32\cmd.exe`. That sounds trivial until you've fought
 a query language that wants `C:\\\\Windows`.
 
+For more hunting tips, please refer to my previous blog posts from TryHackMe boxes:
+
+```c
+- https://mooolight.github.io/Threat-Hunting-Pivoting/
+- https://mooolight.github.io/Threat-Hunting-Hunt-Me-II-Typo-Squatters/
+- https://mooolight.github.io/Threat-Hunting-Hunt-Me-I-Payment-Collectors/
+- https://mooolight.github.io/Threat-Hunting-Foothold/
+- https://mooolight.github.io/ItsyBitsy-SIEM-Challenge/
+- https://mooolight.github.io/Benign-Challenge/
+- https://mooolight.github.io/Splunk-Data-Manipulation/
+- https://mooolight.github.io/Fixit/
+- https://mooolight.github.io/Slingshot/
+- https://mooolight.github.io/Advanced-ELK-Queries/
+- https://mooolight.github.io/Warzone-II/
+- https://mooolight.github.io/Warzone-I/
+- https://mooolight.github.io/Carnage/
+- https://mooolight.github.io/Brim-Cheatsheet/
+- https://mooolight.github.io/Brim-Challenge-Masterminds/
+- https://mooolight.github.io/Brim/
+- https://mooolight.github.io/NetworkMiner/
+- https://mooolight.github.io/Zeekxercises/
+- https://mooolight.github.io/Wireshark-Traffic-Analysis/
+- https://mooolight.github.io/Snort-Live-Attacks/
+- https://mooolight.github.io/Snort-Challenge-I/
+```
+
 
 ---
 
