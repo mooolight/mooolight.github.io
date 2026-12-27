@@ -464,14 +464,7 @@ gantt
     HW-1011 :milestone, 10:24, 0m
 ```
 
-A chain is identified by the ID of its first detection, so any detection in
-it resolves to the same chain. Chains are never stored; they're recomputed
-from the `detections` table on every request, which means a chain grows on
-screen as new alerts arrive.
-
-It has the obvious failure modes, which I'll come back to in Part 10: two
-unrelated incidents within half an hour merge, and nothing links chains
-across hosts.
+In summary, the attack comprises of an Office application that spawned a scrip interpreter which most likely is javascript. From that process, it spawns another Powershell.exe process and executed an encoded command and was hidden as well. Ten minutes after, the attacker decided to place a registry runkey persistence which is one of the most widely used persistence technique. After that, the attacker decided to find out which users it can impersonate on within the compromised endpoint that could be used for privilege escalation vector. Next, the attacker placed a scheduled task which mostly for elevated persistence. Lastly, the attacker have managed to spawn a new beacon with an elevated privilege in the system through the use of either of the process `rundll32/regsvr32/mshtsa.exe`.
 
 ## The chains list
 
