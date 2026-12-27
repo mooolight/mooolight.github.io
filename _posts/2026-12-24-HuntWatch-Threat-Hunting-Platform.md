@@ -612,6 +612,7 @@ Backslashes are literal, so Windows paths can be pasted as they are:
 `image:C:\Windows\System32\cmd.exe`. That sounds trivial until you've fought
 a query language that wants `C:\\\\Windows`.
 
+
 For more hunting tips, please refer to my previous blog posts from TryHackMe boxes:
 
 ```c
@@ -639,7 +640,9 @@ For more hunting tips, please refer to my previous blog posts from TryHackMe box
 ```
 
 
+
 ---
+
 
 # Part 8: Asking a local LLM what's going on
 
