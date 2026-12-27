@@ -757,23 +757,13 @@ minifilter, a WFP callout and AMSI/ETW, which is on both roadmaps.
 | **End to end on a Windows VM** | Not yet run | ❌ **not yet** |
 | `deploy.sh` / `deploy.ps1` flow: checks, copy, hash verification, install success and failure, test-signing enable → reboot → wait | Run end to end against a **simulated** VM: a fake `ssh` that runs each remote command in local PowerShell with Windows-only commands stubbed, and a fake `scp` | ✅ simulated |
 | Deploy scripts against a real Windows VM (Windows OpenSSH paths, elevated admin sessions, PowerShell 5.1) | Not yet run | ❌ **not yet** |
-| Pipe path under Wine (vAgent + a fake hook client) | Planned. Wine can't load drivers, so this only covers the hook half. | ⏳ next |
+| Pipe path under Wine (vAgent + a fake hook client) | Planned. Wine can't load drivers, so this only covers the hook half. | next |
 
-## Known issues I found while reading the code
-
-These predate the integration and aren't fixed yet:
-
-- **`DllMain` sleeps for 500 seconds.** `MainFunction` calls `Sleep(500000)` and is called directly from `DLL_PROCESS_ATTACH`, under the loader lock. The commented-out `CreateThread` shows the original intent.
-- **"Blocking" returns success.** The blocking hooks `return NULL`, which is `STATUS_SUCCESS` (0). The caller is told the allocation or protection change worked. Returning `STATUS_ACCESS_DENIED` would be more direct, and harder for malware to misread.
-- **`dwDesiredAccess & PROCESS_ALL_ACCESS`** is true for almost any access mask, so the `OpenProcess` hook logs nearly every call. (The new structured `process_access` event uses a proper mask instead.)
-- **The pipe has a NULL DACL.** Any process can write to it. vAgent now validates what it forwards, but free-text messages can still be forged.
-- **`DllInject` passes `(PVOID*)pvMemory`** (a NULL pointer) to `ZwAllocateVirtualMemory` instead of `&pvMemory`. This one is worth checking against the prebuilt `test/driver/vDriver.sys`.
 
 ---
 
 # What I learned
 
-- **A contract makes integration boring, in a good way.** HuntWatch's strict validator meant the question was never "will it work?" but "which of these 15 event types does each thing IncaSight sees map to?". Anything that didn't map stayed local.
 - **Hooks and callbacks see different things.** Writing the coverage matrix made it concrete: hooks gave a rule (HW-1014) the kernel sensor couldn't feed, and the kernel sensor gave a rule (HW-1007) the hooks couldn't. That's why real EDRs use both.
 - **Prevention needs its own telemetry.** An attack that was blocked leaves no kernel trace. If the hook doesn't report it, the hunter never learns it happened. Hence the `blocked` field.
 - **Anything that writes into the monitored process becomes part of the monitored process.** Three of the bugs above (the recursion, the agent observing itself, the sleeping `DllMain`) come from the same fact: vhook.dll runs everywhere, including inside its own logger and its own agent.
