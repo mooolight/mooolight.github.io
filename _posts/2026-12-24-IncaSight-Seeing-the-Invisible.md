@@ -778,13 +778,6 @@ These predate the integration and aren't fixed yet:
 - **Prevention needs its own telemetry.** An attack that was blocked leaves no kernel trace. If the hook doesn't report it, the hunter never learns it happened. Hence the `blocked` field.
 - **Anything that writes into the monitored process becomes part of the monitored process.** Three of the bugs above (the recursion, the agent observing itself, the sleeping `DllMain`) come from the same fact: vhook.dll runs everywhere, including inside its own logger and its own agent.
 
-# What's next
-
-1. Build the driver with the WDK, run both sensors on one VM, and replace the ❌ rows above with ✅.
-2. Fix the known issues above, starting with `DllMain` and the blocking return value.
-3. Move vAgent's pipe from a NULL DACL to one that admits only injected processes, or authenticate messages.
-4. Bring the registry callback and WFP work into this tree, which would light up HW-1007, HW-1011 and HW-1012 from IncaSight too.
-5. Detect hook tampering: the next thing an attacker does after reading this post is unhook `ntdll`.
 
 # Wrapping up
 
