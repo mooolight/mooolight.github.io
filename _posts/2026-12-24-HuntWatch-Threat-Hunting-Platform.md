@@ -615,7 +615,6 @@ a query language that wants `C:\\\\Windows`.
 
 For more hunting tips, please refer to my previous blog posts from TryHackMe boxes:
 
-```c
 - https://mooolight.github.io/Threat-Hunting-Pivoting/
 - https://mooolight.github.io/Threat-Hunting-Hunt-Me-II-Typo-Squatters/
 - https://mooolight.github.io/Threat-Hunting-Hunt-Me-I-Payment-Collectors/
@@ -637,7 +636,6 @@ For more hunting tips, please refer to my previous blog posts from TryHackMe box
 - https://mooolight.github.io/Wireshark-Traffic-Analysis/
 - https://mooolight.github.io/Snort-Live-Attacks/
 - https://mooolight.github.io/Snort-Challenge-I/
-```
 
 
 ---
