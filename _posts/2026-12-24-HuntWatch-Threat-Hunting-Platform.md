@@ -697,6 +697,8 @@ Every answer ends with a note saying what its snapshot contained. If the
 answer is wrong because the data wasn't in the snapshot, the analyst can see
 that instead of guessing.
 
+<u>Hardware Limitations</u>:
+
 The snapshot is capped at about 14,000 characters so it fits an
 8,192-token context window with room left for the answer, which is the
 honest limit of a small local model on modest hardware.
