@@ -17,8 +17,7 @@ What it couldn't do was answer the first question anyone asks during an
 incident: **which machines are still infected, right now, and who are they
 talking to?**
 
-So there's a new page in a branch of the project, `huntwatch-netmap`: a
-**network map**. Every endpoint is drawn inside its subnet, with the traffic
+I have added a new feature which is `netmap`. Every endpoint is drawn inside its subnet, with the traffic
 between hosts and out to the internet. An endpoint **glows red and pulses
 while malware is still running on it**.
 
