@@ -612,16 +612,6 @@ Backslashes are literal, so Windows paths can be pasted as they are:
 `image:C:\Windows\System32\cmd.exe`. That sounds trivial until you've fought
 a query language that wants `C:\\\\Windows`.
 
-Under the hood every term becomes a parameterised `LIKE` clause. Field names
-come from an allow-list or must match `^(data|process)(\.[A-Za-z0-9_]+)+$`;
-values are always bound parameters. Telemetry is attacker-controlled, and so
-is anything an analyst pastes *from* telemetry, so the query parser is a
-security boundary.
-
-One bug worth sharing: `process.signed:false`, one of the shipped example
-queries, matched nothing for a while. SQLite's `json_extract` returns JSON
-`false` as the integer `0`, so `'0' LIKE 'false'` never matches. The fix asks
-`json_type()` first and maps booleans back to the words people actually type.
 
 ## Stack counting: finding the odd one out
 
