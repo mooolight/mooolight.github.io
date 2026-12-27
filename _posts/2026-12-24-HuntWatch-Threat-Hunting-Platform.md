@@ -464,7 +464,7 @@ gantt
     HW-1011 :milestone, 10:24, 0m
 ```
 
-In summary, the attack comprises of an Office application that spawned a scrip interpreter which most likely is javascript. From that process, it spawns another Powershell.exe process and executed an encoded command and was hidden as well. Ten minutes after, the attacker decided to place a registry runkey persistence which is one of the most widely used persistence technique. After that, the attacker decided to find out which users it can impersonate on within the compromised endpoint that could be used for privilege escalation vector. Next, the attacker placed a scheduled task which mostly for elevated persistence. Lastly, the attacker have managed to spawn a new beacon with an elevated privilege in the system through the use of either of the process `rundll32/regsvr32/mshtsa.exe`.
+In summary, the attack comprises of an Office application that spawned a script interpreter which most likely is javascript. From that process, it spawns another Powershell.exe process and executed an encoded command and was hidden as well. Ten minutes after, the attacker decided to place a registry runkey persistence which is one of the most widely used persistence technique. After that, the attacker decided to find out which users it can impersonate on within the compromised endpoint that could be used for privilege escalation vector. It remained on that stage for a little over 50 minutes. Next, the attacker placed a scheduled task which mostly for elevated persistence. Lastly, the attacker have managed to spawn a new beacon with an elevated privilege in the system through the use of either of the process `rundll32/regsvr32/mshtsa.exe`.
 
 ## The chains list
 
