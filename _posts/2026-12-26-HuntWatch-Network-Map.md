@@ -92,7 +92,7 @@ ordinary SMB connections to the same server stay grey.
 # Clicking a host
 
 Select anything on the map and a side panel explains why it looks the way it
-does. Links that don't involve it fade out.
+does. Links that are not involved fade out.
 
 ![A selected host](/assets/img/network-map-selected.png)
 _SRV-ENG-04 selected: `svcmgr.exe`, the service pushed over SMB, is still running; the recon tools it started have exited. Its connections show the inbound SMB from the infected workstation and the call out to the C2 server._
