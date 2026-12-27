@@ -198,8 +198,7 @@ sudo apt install gcc-mingw-w64-x86-64 mingw-w64 make
 ls /usr/share/mingw-w64/include/ddk | grep -E "ntifs|wdm"
 ```
 
-A driver is just a PE file with a few special properties. Here's the
-Makefile rule:
+Here's the Makefile rule:
 
 ```make
 CC   = x86_64-w64-mingw32-gcc
