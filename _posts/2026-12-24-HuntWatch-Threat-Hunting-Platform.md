@@ -101,10 +101,10 @@ contract is where we start.
 
 Before any code, the rules I held myself to:
 
-1. **The contract comes first.** Sensor and platform agree on a written JSON format; neither side's internals leak into the other.
-2. **Keep everything the sensor sent.** Index a few fields for speed, but store the whole event, so a question nobody thought of yet can still be answered.
+1. **The contract comes first.** Sensor and platform agree on a written JSON format.
+2. **Keep everything the sensor sent.** Index a few fields for speed, but store the whole event.
 3. **One process, one file.** SQLite, no message queue, no container orchestra. A lab tool should start with one command.
-4. **Telemetry is hostile.** Command lines and file names are written by whatever runs on the endpoint, *including the malware*. Nothing from the API is ever treated as markup, SQL, or instructions.
+4. **Telemetry is hostile.** Command lines and file names are written by whatever runs on the endpoint. 
 5. **Derive, don't duplicate.** Attack chains and model prompts are computed from stored data on demand, so they can never drift out of sync.
 6. **Observe only.** Like the sensor, the platform never acts on an endpoint.
 
