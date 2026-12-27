@@ -191,7 +191,7 @@ Three structural choices worth calling out:
 
 - **`process` is always the actor.** Whatever happened, the `process` block describes who did it. Rules can always read `process.image` without caring about the event type.
 - **`data` is the per-type payload.** A connection has `remote_ip`/`remote_port`, a registry write has `key`/`value_name`/`value_data`, an LSASS handle has `target_image`/`granted_access`.
-- **Identity is a GUID, not a PID.** Windows reuses process IDs constantly. Every process gets a `process_guid` that is unique for its lifetime, and points at its parent's `parent_guid`. Process trees and attack graphs are built entirely from these two fields.
+- **GUID is used for identification, not a PID.** Windows reuses process IDs constantly. Process and Parent GUID is only used within the hunting platform. Process trees and attack graphs are built entirely from these two fields.
 
 ## The transport rules
 
