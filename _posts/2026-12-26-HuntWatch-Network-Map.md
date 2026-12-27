@@ -22,7 +22,7 @@ So there's a new page in a branch of the project, `huntwatch-netmap`: a
 between hosts and out to the internet. An endpoint **glows red and pulses
 while malware is still running on it**.
 
-![The network map](/assets/img/huntwatch/network-map.png)
+![The network map](/assets/img/network-map.png)
 _Three endpoints with malware still running, one compromised host where the malware has already exited, one clean host. Red dashed lines are traffic from flagged processes, including the lateral move from WS-FIN-01 to SRV-ENG-04._
 
 > All screenshots come from HuntWatch's **simulator**, not a real sensor. In a
@@ -101,7 +101,7 @@ the ranges that are actually internal, instead of trusting `is_private`.
 Select anything on the map and a side panel explains why it looks the way it
 does. Links that don't involve it fade out.
 
-![A selected host](/assets/img/huntwatch/network-map-selected.png)
+![A selected host](/assets/img/network-map-selected.png)
 _SRV-ENG-04 selected: `svcmgr.exe`, the service pushed over SMB, is still running; the recon tools it started have exited. Its connections show the inbound SMB from the infected workstation and the call out to the C2 server._
 
 For a host, the panel shows:
