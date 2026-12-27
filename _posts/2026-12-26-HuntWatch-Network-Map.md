@@ -158,10 +158,8 @@ python3 tools/simulate_agent.py --once               # history, attacks, lateral
 python3 tools/simulate_agent.py --attack-rate 0      # keeps the sensors "online"
 ```
 
-Open **Network map**, or go straight to a host with `#/netmap?select=WS-FIN-01`.
-
 # What's next
 
 - Use the lateral edge for more than drawing: join the attack chains on both ends of it into one incident.
 - Group large fleets: draw subnets as single nodes until you zoom in.
-- Point the real [mini sensor]({% post_url 2026-12-24-Building-a-Mini-EDR-from-Scratch %}) at it. One catch: the sensor doesn't collect network events yet, so the hosts would still glow correctly, but the lines would be missing.
+- Point the real [mini sensor]({% post_url 2026-12-24-Building-a-Mini-EDR-from-Scratch %}) at it. One catch: the sensor doesn't collect network events yet, so the hosts would still glow correctly, but the lines would be missing. (Missing WFP)
