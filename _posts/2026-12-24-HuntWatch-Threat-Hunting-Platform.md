@@ -701,7 +701,9 @@ The snapshot is capped at about 14,000 characters so it fits an
 8,192-token context window with room left for the answer, which is the
 honest limit of a small local model on modest hardware.
 
-## Prompt injection: contained, not solved
+## Prompt injection: contained, not solved 
+
+***Note: This is `not` the priority for this project and blog post. The point of this is how the driver works with the huntwatch platform and not the current vulnerability of AI technology consolidated with the huntwatch platform.***
 
 Here's the uncomfortable part. Command lines and script blocks are written by
 whatever runs on the endpoint. If malware runs:
