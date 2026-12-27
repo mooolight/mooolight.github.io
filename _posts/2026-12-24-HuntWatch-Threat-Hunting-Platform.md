@@ -743,26 +743,6 @@ _The overview: an Ask box, fleet health tiles, and (below the fold) telemetry vo
 | **Hosts** | Sensor inventory: online/offline, versions, last seen. |
 | **Live** | Events and detections streaming in over server-sent events. The first page to open when testing a sensor. |
 
-## No framework, on purpose
-
-The front end is three JavaScript files and a stylesheet, loaded as-is. Every
-DOM node is built by one helper:
-
-```js
-function h(tag, attrs, ...children) {
-  const el = document.createElement(tag);
-  // ...set attributes and listeners...
-  for (const c of children.flat())
-    el.append(c instanceof Node ? c : document.createTextNode(String(c)));
-  return el;
-}
-```
-
-There is no `innerHTML` anywhere in the codebase. Combined with a strict
-Content Security Policy (`script-src 'self'`, no inline scripts or styles),
-that means a process named `<img src=x onerror=alert(1)>.exe` renders as
-exactly that text. When your input is by definition written by attackers,
-that guarantee is worth more than any framework convenience.
 
 ---
 
