@@ -139,13 +139,6 @@ flowchart LR
 | Build process trees | | ✅ |
 | JSON, HTTP, retries | | ✅ |
 
-## Other principles
-
-1. **Bounded everything.** The kernel queue has a byte cap, strings have length caps, the agent's backlog has an event cap. When a limit is hit, we drop and *count*, never block, never grow forever.
-2. **Idle unless someone's listening.** With no agent attached, callbacks return immediately and the driver allocates nothing.
-3. **Never touch a user-mode pointer in the kernel.** More on this in the registry section.
-4. **One file per component.** Readable in one sitting.
-
 ## The contract we're aiming at
 
 The backend defines what it wants. HuntWatch accepts batches like this:
