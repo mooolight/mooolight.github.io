@@ -757,7 +757,6 @@ minifilter, a WFP callout and AMSI/ETW, which is on both roadmaps.
 | **End to end on a Windows VM** | Not yet run | ❌ **not yet** |
 | `deploy.sh` / `deploy.ps1` flow: checks, copy, hash verification, install success and failure, test-signing enable → reboot → wait | Run end to end against a **simulated** VM: a fake `ssh` that runs each remote command in local PowerShell with Windows-only commands stubbed, and a fake `scp` | ✅ simulated |
 | Deploy scripts against a real Windows VM (Windows OpenSSH paths, elevated admin sessions, PowerShell 5.1) | Not yet run | ❌ **not yet** |
-| Pipe path under Wine (vAgent + a fake hook client) | Planned. Wine can't load drivers, so this only covers the hook half. | next |
 
 
 ---
