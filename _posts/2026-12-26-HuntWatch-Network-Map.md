@@ -5,7 +5,7 @@ categories: [Blue Team, EDR Development]
 tags: [Threat Hunting, EDR, Visualization, Lateral Movement, HuntWatch]
 mermaid: true
 image:
-  path: /assets/img/huntwatch/network-map.png
+  path: /assets/img/network-map.png
   alt: HuntWatch network map with three endpoints glowing red
 ---
 
