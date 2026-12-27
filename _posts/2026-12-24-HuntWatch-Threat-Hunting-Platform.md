@@ -613,28 +613,6 @@ Backslashes are literal, so Windows paths can be pasted as they are:
 a query language that wants `C:\\\\Windows`.
 
 
-## Stack counting: finding the odd one out
-
-On a fleet of similar machines, the interesting value is usually the **rare**
-one: the binary that ran on one host, the port used once, the domain looked
-up a single time. Stack counting is just `GROUP BY ... ORDER BY count`, but
-offering *rarest first* as a one-click option changes how you hunt.
-
-A typical loop with the simulated data:
-
-```mermaid
-flowchart LR
-    q1["type:network_connect"] --> s1["stack on Remote port,<br/>rarest first"]
-    s1 --> r1["4444 ×1 · 80 ×1 · 443 ×20"]
-    r1 --> q2["press − on 443"]
-    q2 --> s2["stack on Process image"]
-    s2 --> r2["upd.exe → 4444<br/>powershell.exe → 80"]
-```
-
-Two clicks from "all connections" to "an unsigned binary in Temp talking to
-port 4444". Each value in the stack has `+` and `−` buttons that rewrite the
-query, so the loop never requires typing.
-
 ---
 
 # Part 8: Asking a local LLM what's going on
