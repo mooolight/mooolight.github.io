@@ -8,9 +8,7 @@ mermaid: true
 
 # Introduction
 
-Today's earlier posts built two halves of a tiny EDR:
-[a kernel driver and agent that only observe]({% post_url 2026-12-24-Building-a-Mini-EDR-from-Scratch %})
-(**huntwatch-sensor**), and
+Today's earlier posts built with the EDR:
 [a threat hunting platform that makes sense of what they report]({% post_url 2026-12-24-HuntWatch-Threat-Hunting-Platform %})
 (**HuntWatch**).
 
