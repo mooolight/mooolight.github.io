@@ -405,7 +405,6 @@ before it's saved, lets IncaSight refuse the obvious form outright.
 # References
 
 - [IncaSight: Seeing the Invisible]({% post_url 2026-12-24-IncaSight-Seeing-the-Invisible %}): the main IncaSight post, including deployment
-- [IncaSight: Blocking Section-Map Process Injection from the Kernel]({% post_url 2026-12-24-IncaSight-Blocking-Section-Map-Injection %})
 - [IncaSight: Stopping the Fodhelper UAC Bypass, and Detecting It in HuntWatch]({% post_url 2026-12-25-IncaSight-Stopping-the-Fodhelper-UAC-Bypass %})
 - [HuntWatch: Building a Threat Hunting Platform for a Homemade EDR]({% post_url 2026-12-24-HuntWatch-Threat-Hunting-Platform %})
 - `impairingdefenses/eppfirewallblock` in my Beacon Object Files collection (credits: Microsoft's firewall samples, reenz0h / Sektor7)
