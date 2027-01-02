@@ -11,8 +11,7 @@ image:
 
 # Introduction
 
-In the [previous post]({% post_url 2026-12-24-Building-a-Mini-EDR-from-Scratch %})
-we built the endpoint half of an EDR: a Windows kernel driver that gets told
+A Windows kernel driver that gets told
 when processes start, threads are injected, handles are opened and registry
 values change, and a user-mode agent that turns those notifications into JSON.
 
