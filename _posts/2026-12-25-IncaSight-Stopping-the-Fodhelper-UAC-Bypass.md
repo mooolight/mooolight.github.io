@@ -8,9 +8,7 @@ mermaid: true
 
 # Introduction
 
-The [previous mini-post]({% post_url 2026-12-24-IncaSight-Blocking-Section-Map-Injection %})
-taught IncaSight's kernel driver to stop a process-injection BOF. This one
-takes on another BOF from my Beacon Object Files collection: the **fodhelper
+This one takes on another BOF from my Beacon Object Files collection: the **fodhelper
 UAC bypass**. It turns a medium-integrity administrator session into a
 high-integrity one without ever showing a UAC prompt.
 
@@ -360,7 +358,6 @@ whether or not it was stopped.
 # References
 
 - [IncaSight: Seeing the Invisible]({% post_url 2026-12-24-IncaSight-Seeing-the-Invisible %}): the main IncaSight post, including deployment
-- [IncaSight: Blocking Section-Map Process Injection from the Kernel]({% post_url 2026-12-24-IncaSight-Blocking-Section-Map-Injection %})
 - [HuntWatch: Building a Threat Hunting Platform for a Homemade EDR]({% post_url 2026-12-24-HuntWatch-Threat-Hunting-Platform %})
 - `privilegeescalation/fodhelper` in my Beacon Object Files collection. Its credits include cocomelonc's *Malware Development for Ethical Hackers* (UAC evasion using fodhelper.exe) and the VX-API fodhelper artifact cleanup.
 - MITRE ATT&CK, [T1548.002 Abuse Elevation Control Mechanism: Bypass User Account Control](https://attack.mitre.org/techniques/T1548/002/)
