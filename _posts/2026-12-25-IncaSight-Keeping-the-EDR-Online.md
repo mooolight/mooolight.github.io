@@ -16,9 +16,8 @@ sleep.
 
 The `eppfirewallblock` BOF in my Beacon Object Files collection does exactly
 that, with the most ordinary tool on the box: a **Windows Firewall rule**.
-This mini-post, the third in the series after
-[section-map injection]({% post_url 2026-12-24-IncaSight-Blocking-Section-Map-Injection %})
-and the [fodhelper UAC bypass]({% post_url 2026-12-25-IncaSight-Stopping-the-Fodhelper-UAC-Bypass %}),
+This mini-post, another in the series after
+the [fodhelper UAC bypass]({% post_url 2026-12-25-IncaSight-Stopping-the-Fodhelper-UAC-Bypass %}),
 covers:
 
 - **prevention** in a new variant, `IncaSight-eppfw`, built from the main tree: a registry callback that parses every firewall rule as it's stored;
